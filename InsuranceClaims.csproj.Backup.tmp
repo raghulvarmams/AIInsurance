@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UserSecretsId>f60b23fc-96e8-4983-a144-dfcd03f75236</UserSecretsId>
+  </PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Microsoft.Agents.AI" Version="1.27.0" />
+		<PackageReference Include="Microsoft.Agents.AI.Workflows" Version="1.27.0" />
+		<PackageReference Include="Microsoft.Extensions.AI.OpenAI" Version="10.11.0" />
+		<PackageReference Include="Microsoft.Extensions.Configuration.UserSecrets" Version="6.0.1" />
+		<PackageReference Include="OpenAI" Version="2.14.0" />
+	</ItemGroup>
+</Project>

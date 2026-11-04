@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>InsuranceClaims</id>
+    <version>1.0.0</version>
+    <authors>InsuranceClaims</authors>
+    <description>Package Description</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net10.0">
+        <dependency id="LiteDB" version="5.0.21" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Agents.AI" version="1.27.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Agents.AI.Workflows" version="1.27.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.AI.OpenAI" version="10.11.0" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Configuration.UserSecrets" version="6.0.1" exclude="Build,Analyzers" />
+        <dependency id="OpenAI" version="2.14.0" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Raghul\AI\AIAgents\InsuranceAgent\InsuranceClaims\bin\Debug\net10.0\InsuranceClaims.runtimeconfig.json" target="lib\net10.0\InsuranceClaims.runtimeconfig.json" />
+    <file src="C:\Raghul\AI\AIAgents\InsuranceAgent\InsuranceClaims\bin\Debug\net10.0\InsuranceClaims.dll" target="lib\net10.0\InsuranceClaims.dll" />
+  </files>
+</package>
