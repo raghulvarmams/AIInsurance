@@ -41,7 +41,14 @@ From the project directory:
 
 Use four-space indentation, nullable reference types, and implicit usings as configured. Follow existing namespaces and naming conventions; keep business rules out of console I/O and LLM prompts where deterministic code is appropriate. Inspect existing NuGet references and the restored package version/API documentation before using a package. Add dependencies only when needed and explain the choice.
 
-## Validation, Privacy, and Git
+## Git and Pull Request Workflow
 
-When tests exist, add focused coverage for normal, invalid, and boundary cases, especially claim validation, eligibility, and workflow transitions. Run the build and relevant tests after code changes and report results. Never log or commit API keys, credentials, or sensitive customer information. Use concise imperative commit subjects; the repository currently has too little history to establish a stricter convention.
+Never commit directly to `main` or push to `main`. For each feature, create a dedicated branch from the appropriate current base, using `feature/<short-description>`; use `fix/<short-description>` for bug fixes. Commit changes to that branch with concise imperative subjects, run the relevant validation, and push only the feature branch. Open or prepare a pull request for review when the available tools support it. Leave merging to the user after PR validation; do not merge the branch yourself. Do not force-push unless the user explicitly asks.
+
+## Validation and Privacy
+
+When tests exist, add focused coverage for normal, invalid, and boundary cases, especially claim validation, eligibility, and workflow transitions. Run the build and relevant tests after code changes and report results. Never log or commit API keys, credentials, or sensitive customer information.
+
+
+
 
